@@ -35,19 +35,22 @@
 
 ## Next steps
 
-1. Optional: add the address to each page's head tags (`canonical`, `og:image`), so link
-   previews show a picture. Read the team's SEO guide first. If a domain is bought later, use
-   that address instead.
-2. Optional: buy a domain (simplysilva.com was free at Cloudflare on 2026-12-13, US$11.17 a year)
-   and point it at the site.
-3. Optional: pick a new picture for the 3 Tips post.
-4. Optional: rewrite README.md as a step-by-step guide for editing on github.com without Claude.
-5. Fix 5 links that are broken on Wix too (Wix cut them at 100 characters), so they were copied
-   as they are. In "Why Being A First-Gen Student Sucks": "variety of ways" (eab.com) and "more
-   focused on their studies" (insightintodiversity.com, page gone). In the 3 Tips post: "cheap and
-   even free college supplies", "no one realized" (each is two addresses glued together) and
-   "this article" (studentcoachingservices). Alica gives the right addresses, or the links come
-   out.
+1. Optional: buy a domain (simplysilva.com was free at Cloudflare on 2026-12-13, US$11.17 a year)
+   and point it at the site. Then change the full addresses in every page's head tags
+   (`og:url`, `og:image`, `canonical`) to the new domain.
+2. Optional: pick a new picture for the 3 Tips post.
+3. Optional: rewrite README.md as a step-by-step guide for editing on github.com without Claude.
+
+## Link previews and links (2026-12-20)
+
+- Every page except `404.html` has link-preview tags (`og:image`, `og:url`, `canonical` and
+  others) pointing at https://alicadesilva.github.io. The pictures are in `images/share/`: a
+  collage of Alica for the home page, blog list, category pages and the 3 Tips post, and one per
+  post. The "Staying Unplugged" picture is mostly text (the word BLACKOUT), which the team's SEO
+  guide advises against; kept because it is the post's own picture.
+- The links Wix had cut short are fixed: 4 turned into plain text, "this article" in the 3 Tips
+  post points at the full address, and "here" in the First-Gen post (a guide that no longer
+  exists) points at its 2022 copy on the Internet Archive.
 
 ## How the pages were made
 
