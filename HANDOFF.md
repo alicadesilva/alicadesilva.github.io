@@ -6,9 +6,13 @@
   posts. Text is copied word for word from Wix.
 - Checked against Wix side by side at desktop width. The phone layout is new, because Wix's own
   phone version cuts text off.
-- 32 click-through checks pass: poem tabs, photo viewer, phone menu, jump links, blog links,
-  share links, the video, every internal link and picture.
-- Not online yet. Nothing is committed to git yet.
+- 39 click-through checks pass (`checks/interact.py`): poem tabs, photo viewer, phone menu, jump
+  links, blog card sizes, Recent Posts, copy link, the video, every internal link and picture.
+- A second Claude reviewed it fresh. Everything it found is fixed except the items under
+  "Next steps".
+- Committed to git locally (branch `main`). Not online yet.
+- To look at it on this PC, ask Claude to open the "simplysilva-site" preview: it is listed in
+  `~/Claude/Projects/hub-search-redesign/.claude/launch.json`.
 
 ## Decided
 
@@ -35,6 +39,12 @@
 4. Optional: buy a domain (simplysilva.com was free at Cloudflare on 2026-12-13, US$11.17 a year)
    and point it at the site.
 5. Optional: pick a new picture for the 3 Tips post.
+6. Fix 5 links that are broken on Wix too (Wix cut them at 100 characters), so they were copied
+   as they are. In "Why Being A First-Gen Student Sucks": "variety of ways" (eab.com) and "more
+   focused on their studies" (insightintodiversity.com, page gone). In the 3 Tips post: "cheap and
+   even free college supplies", "no one realized" (each is two addresses glued together) and
+   "this article" (studentcoachingservices). Alica gives the right addresses, or the links come
+   out.
 
 ## How the pages were made
 
