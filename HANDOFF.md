@@ -10,16 +10,21 @@
   links, blog card sizes, Recent Posts, copy link, the video, every internal link and picture.
 - A second Claude reviewed it fresh. Everything it found is fixed except the items under
   "Next steps".
-- Committed to git locally (branch `main`). Not online yet.
+- **Live at https://alicadesilva.github.io** (since 2026-12-20), from the public repository
+  https://github.com/alicadesilva/alicadesilva.github.io on Alica's personal GitHub account.
+  Every push to `main` updates the site within a minute or two. Small edits can also be made
+  straight on github.com (pencil icon on a file, then "Commit changes").
+- Pushing from this PC: the project's own git settings make git use Windows' GitHub sign-in as
+  `alicadesilva`, not the work account's `gh` login, and commits carry the personal account's
+  private email. Keep it that way; never push this project with the work account.
 - To look at it on this PC, ask Claude to open the "simplysilva-site" preview: it is listed in
   `~/Claude/Projects/hub-search-redesign/.claude/launch.json`.
 
 ## Decided
 
 - Hand-built site, not WordPress or Wix (Alica, 2026-12-13).
-- Hosting: GitHub Pages recommended, because updating is simplest. Its free plan needs the code
-  to be public. Cloudflare Pages is the choice if the code should be private. Either way it must
-  be a personal account, not a work one.
+- Hosting: GitHub Pages on a personal account (Alica, 2026-12-20), because it is simplest to
+  keep up alone: files can be edited on github.com with no software. The files are public.
 
 ## Differences from Wix, on purpose
 
@@ -30,16 +35,14 @@
 
 ## Next steps
 
-1. Alica picks GitHub or Cloudflare and makes a personal account (their sign-in, not Claude's).
-2. Claude pushes the site there after Alica's yes, and Alica turns on Pages.
-3. Once the final address is known, add it to each page's head tags (`canonical`, `og:image`),
-   which need the full address. If the site lives in a subfolder (like
-   `username.github.io/simplysilva/`), `404.html` needs its links changed from `/` to the
-   subfolder.
-4. Optional: buy a domain (simplysilva.com was free at Cloudflare on 2026-12-13, US$11.17 a year)
+1. Optional: add the address to each page's head tags (`canonical`, `og:image`), so link
+   previews show a picture. Read the team's SEO guide first. If a domain is bought later, use
+   that address instead.
+2. Optional: buy a domain (simplysilva.com was free at Cloudflare on 2026-12-13, US$11.17 a year)
    and point it at the site.
-5. Optional: pick a new picture for the 3 Tips post.
-6. Fix 5 links that are broken on Wix too (Wix cut them at 100 characters), so they were copied
+3. Optional: pick a new picture for the 3 Tips post.
+4. Optional: rewrite README.md as a step-by-step guide for editing on github.com without Claude.
+5. Fix 5 links that are broken on Wix too (Wix cut them at 100 characters), so they were copied
    as they are. In "Why Being A First-Gen Student Sucks": "variety of ways" (eab.com) and "more
    focused on their studies" (insightintodiversity.com, page gone). In the 3 Tips post: "cheap and
    even free college supplies", "no one realized" (each is two addresses glued together) and
